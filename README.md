@@ -2,7 +2,7 @@
 
 An interactive dashboard built in **Google Looker Studio**, visualizing key drivers of employee attrition across 1,470 employee records from the IBM HR Analytics dataset.
 
-🔗 **[View the live interactive dashboard here](PASTE_YOUR_LINK_HERE)**
+🔗 **[View the live interactive dashboard here](🔗 **[https://datastudio.google.com/reporting/922619b3-1300-4245-a8fc-ba3ff0b92318)**
 
 This is a companion piece to my written findings report: [hr-attrition-analysis](https://github.com/shamei123/hr-attrition-analysis)
 
